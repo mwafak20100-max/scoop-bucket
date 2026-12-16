@@ -1,0 +1,15 @@
+{
+    "version": "1.0.0",
+    "description": "Merge, split and rotate PDF pages offline. Portable, no install, no upload, no telemetry.",
+    "homepage": "https://mwafak-tools.pages.dev/pdfmate/",
+    "license": "Freeware",
+    "url": "https://mwafak-tools.pages.dev/pdfmate/PDFMate.exe#/pdfmate.exe",
+    "hash": "95dfa9b04c7bf76240f33f07c822f6b2f3fe1268e1bf70722e8815f9e55368d0",
+    "bin": "pdfmate.exe",
+    "shortcuts": [
+        [
+            "pdfmate.exe",
+            "PDFMate"
+        ]
+    ]
+}
