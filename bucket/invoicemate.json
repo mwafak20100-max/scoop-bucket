@@ -1,0 +1,15 @@
+{
+    "version": "1.0.0",
+    "description": "Offline invoices and receipts: customers, line items, discount and tax, A4 PDF export. Portable, no account, no telemetry.",
+    "homepage": "https://mwafak-tools.pages.dev/invoicemate/",
+    "license": "Freeware",
+    "url": "https://mwafak-tools.pages.dev/invoicemate/InvoiceMate.exe#/invoicemate.exe",
+    "hash": "494d5812cf6860a4c5e6e109627f5658ca334df45da6cd0c47cf803cb31e33b5",
+    "bin": "invoicemate.exe",
+    "shortcuts": [
+        [
+            "invoicemate.exe",
+            "InvoiceMate"
+        ]
+    ]
+}
